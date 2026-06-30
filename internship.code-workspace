@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"name": "internship",
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "File Paths"
+	}
+}
